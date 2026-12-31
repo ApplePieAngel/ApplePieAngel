@@ -18,26 +18,13 @@
 
 <h2 align="center">📚 Books I've read</h2>
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h3>🌷 Designing Data-Intensive Applications</h3>
-      <p>Martin Kleppmann · <a href="https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/">O'Reilly</a></p>
-      <p><sub>Reliable, scalable, and maintainable data systems.</sub></p>
-    </td>
-    <td valign="top" width="50%">
-      <h3>🎀 Building Event-Driven Microservices</h3>
-      <p>Adam Bellemare · <a href="https://www.oreilly.com/library/view/building-event-driven-microservices/9781492057888/">O'Reilly</a></p>
-      <p><sub>Event streams and data in distributed systems.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" colspan="2" align="center">
-      <h3>✨ System Design Interview · Volumes 1 &amp; 2</h3>
-      <p>Alex Xu · <a href="https://bytebytego.com/">ByteByteGo</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  🌷 <strong>Designing Data-Intensive Applications</strong> — Martin Kleppmann
+  <br>
+  🎀 <strong>Building Event-Driven Microservices</strong> — Adam Bellemare
+  <br>
+  ✨ <strong>System Design Interview · Volumes 1 &amp; 2</strong> — Alex Xu
+</p>
 
 <p align="center">🩷 &nbsp; 💛 &nbsp; 🩵 &nbsp; 💜 &nbsp; 💚</p>
 
@@ -65,7 +52,7 @@
 </p>
 
 <p align="center">
-  A starting point for the AI Safety shelf:
+  Currently working through:
   <a href="https://bluedot.org/courses/technical-ai-safety">BlueDot's Technical AI Safety curriculum</a>
 </p>
 
