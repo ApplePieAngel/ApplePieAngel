@@ -2,35 +2,31 @@
   <a href="https://www.youtube.com/watch?v=M_-kLjzMazA">
     <img src="assets/penacony-skyline.gif" alt="Penacony's Dream's Edge skyline beneath a starry sky and meteor shower" width="100%">
   </a>
-  <br>
-  <sub>🌠 1440p scenery loop from <a href="https://www.youtube.com/watch?v=M_-kLjzMazA">Walliverse's Penacony live wallpaper</a> · MoeWalls watermark retained</sub>
 </p>
 
 <h1 align="center">✦ Welcome to my little corner ✦</h1>
 
 <p align="center">
-  Hi there! Thanks for checking out my page ❤️
+  Hi there! Thanks for checking out my page ✦
   <br>
   <sub>A tiny scrapbook of ideas, systems, and things worth learning.</sub>
 </p>
 
-<p align="center">✂️ ───── ⋆｡°✩°｡⋆ ───── ✂️</p>
+<p align="center">───── ⋆｡°✩°｡⋆ ─────</p>
 
-<h2 align="center">📚 Books I've read</h2>
+<h2 align="center">✦ Books I've read ✦</h2>
 
 <p align="center">
-  🌷 <strong>Designing Data-Intensive Applications</strong> — Martin Kleppmann
+  <strong>Designing Data-Intensive Applications</strong> — Martin Kleppmann
   <br>
-  🎀 <strong>Building Event-Driven Microservices</strong> — Adam Bellemare
+  <strong>Building Event-Driven Microservices</strong> — Adam Bellemare
   <br>
-  ✨ <strong>System Design Interview · Volumes 1 &amp; 2</strong> — Alex Xu
+  <strong>System Design Interview · Volumes 1 &amp; 2</strong> — Alex Xu
   <br>
-  🫧 <strong>Clean Code</strong> — Robert C. Martin
+  <strong>Clean Code</strong> — Robert C. Martin
 </p>
 
-<p align="center">🩷 &nbsp; 💛 &nbsp; 🩵 &nbsp; 💜 &nbsp; 💚</p>
-
-<h2 align="center">📄 Paper spotlight · Distributed Systems</h2>
+<h2 align="center">✦ Paper spotlight · Distributed Systems ✦</h2>
 
 <p align="center">
   <strong><a href="https://www.cs.cmu.edu/~15721-f24/papers/Kafka.pdf">Kafka: a Distributed Messaging System for Log Processing</a></strong>
@@ -42,9 +38,9 @@
   <sub>LinkedIn context: <a href="https://web.archive.org/web/20250811142622/https://engineering.linkedin.com/kafka/announcing-release-apache-kafka-071">the August 2012 Kafka 0.7.1 release article</a> (archived).</sub>
 </p>
 
-<p align="center">📎 ──────── ✦ ──────── 📎</p>
+<p align="center">──────── ✦ ────────</p>
 
-<h2 align="center">🔭 My study desk</h2>
+<h2 align="center">✦ My study desk ✦</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20SAFETY-exploring-e8b6d8?style=for-the-badge&labelColor=7555a5" alt="Exploring AI Safety">
@@ -58,20 +54,20 @@
   <a href="https://bluedot.org/courses/technical-ai-safety">BlueDot's Technical AI Safety curriculum</a>
 </p>
 
-<p align="center">📰 ──────── ✦ ──────── 📰</p>
+<p align="center">──────── ✦ ────────</p>
 
-<h2 align="center">📰 Fresh clippings · 2026</h2>
+<h2 align="center">✦ Fresh clippings · 2026 ✦</h2>
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3>🧠 International AI Safety Report</h3>
+      <h3>✦ International AI Safety Report</h3>
       <p><strong>February 3, 2026</strong></p>
       <p>A global review of research on general-purpose AI capabilities and risks, led by Yoshua Bengio and backed by more than 30 countries and international organizations.</p>
       <p><a href="https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026">Read the report →</a></p>
     </td>
     <td valign="top" width="50%">
-      <h3>☕ Apache Kafka 4.4.0</h3>
+      <h3>✦ Apache Kafka 4.4.0</h3>
       <p><strong>October 22, 2026</strong></p>
       <p>A major release with 25 KIPs and 963 commits since 4.3.0, including updates across Kafka's core components.</p>
       <p><a href="https://kafka.apache.org/blog/2026/10/22/apache-kafka-4.4.0-release-announcement/">Read the release notes →</a></p>
@@ -79,9 +75,9 @@
   </tr>
 </table>
 
-<p align="center">📎 ──────── ✦ ──────── 📎</p>
+<p align="center">──────── ✦ ────────</p>
 
-<h2 align="center">🗂️ Browse my shelves</h2>
+<h2 align="center">✦ Browse my shelves ✦</h2>
 
 <p align="center">
   <a href="https://github.com/ApplePieAngel?tab=repositories">Explore my repositories</a>
@@ -89,10 +85,10 @@
   <sub>Thanks for stopping by and flipping through my page!</sub>
 </p>
 
-<p align="center">🌙 &nbsp; ✧ &nbsp; 💌 &nbsp; ✧ &nbsp; ⭐</p>
+<p align="center">✦ &nbsp; ★ &nbsp; ✧ &nbsp; ★ &nbsp; ✦</p>
 
 <p align="center">
   Thanks for visiting!
   <br>
-  <sub>♡ Leave with a little sparkle ♡</sub>
+  <sub>✦ Leave with a little sparkle ✦</sub>
 </p>
