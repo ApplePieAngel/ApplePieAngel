@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://tenor.com/view/hsr-honkai-honkai-star-honkai-rail-honkai-star-rail-gif-12291536496553464913">
-    <img src="https://media1.tenor.com/m/qpRPUfzRlFEAAAAd/hsr-honkai.gif" alt="Two travelers on a balcony overlooking a city as shooting stars cross the sky" width="100%">
+  <a href="https://www.youtube.com/watch?v=M_-kLjzMazA">
+    <img src="assets/penacony-skyline.gif" alt="Penacony's Dream's Edge skyline beneath a starry sky and meteor shower" width="100%">
   </a>
   <br>
-  <sub>🎞️ Penacony postcard GIF by <a href="https://tenor.com/users/kagetsutoya">KagetsuToya</a> via <a href="https://tenor.com/">Tenor</a></sub>
+  <sub>🌠 1440p scenery loop from <a href="https://www.youtube.com/watch?v=M_-kLjzMazA">Walliverse's Penacony live wallpaper</a> · MoeWalls watermark retained</sub>
 </p>
 
 <h1 align="center">✦ Welcome to my little corner ✦</h1>
@@ -24,6 +24,8 @@
   🎀 <strong>Building Event-Driven Microservices</strong> — Adam Bellemare
   <br>
   ✨ <strong>System Design Interview · Volumes 1 &amp; 2</strong> — Alex Xu
+  <br>
+  🫧 <strong>Clean Code</strong> — Robert C. Martin
 </p>
 
 <p align="center">🩷 &nbsp; 💛 &nbsp; 🩵 &nbsp; 💜 &nbsp; 💚</p>
